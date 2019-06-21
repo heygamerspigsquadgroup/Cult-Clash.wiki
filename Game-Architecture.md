@@ -13,4 +13,7 @@
 
 ## Technical
 ### Client-Server
+#### Client
+
+#### Server
 * Authoritative server keeps track of all data including: player position, player rune set, player controls
