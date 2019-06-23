@@ -16,6 +16,25 @@
 #### Client
 
 #### Server
-* Authoritative server keeps track of all data including: player position, player rune set, player controls
+* Authoritative server keeps track of all data including player position, player rune set, player controls
 
-![](http://www.plantuml.com/plantuml/png/SoWkIImgAStDKKZEpot8pqlDA-5AJ2x9Br98pia4SVBoKr8L4WiAk58IInAJ4ejJ5LAIkBXIaXHqxS32G0nambGxfEQb00q30000)
+## Mechanics
+### Win condition
+* A player must fill their rune slot with the required keys to summon their god and win.
+
+### Game Manager
+The game manager checks for states that lock the game and resolve them. Also, the game manager handles rune spawning.
+
+### Players
+* Players can throw, jump, drop (when on a platform), go left, and go right.
+    * Throwing
+
+    * Jump
+    * Drop
+
+### Runes and Rune Slots
+#### Runes
+*
+
+#### Runes Slots
+*
