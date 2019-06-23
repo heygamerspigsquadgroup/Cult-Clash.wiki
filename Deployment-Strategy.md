@@ -8,6 +8,24 @@
 
 # Technology
 - CloudFormation
-- Terraform
 - Semaphore
+- Docker (with autoscaling!)
 
+# Resources
+- <https://github.com/pgarbe/containers_on_aws>
+
+# Basic Flow
+1) build application
+2) package docker for backend
+3) Run cloudformation for vpc, route53, mongo
+4) Run cloudformation for containers & s3
+5) invalidate cloudfront for s3 content
+
+# Will need
+1) route53 master domain for all of our code
+    * should have .cult-clash.com or similar. Must be configured beforehand
+    * will use api prefix for backend
+    * will use no prefix for master, beta for beta, and then pr# for pull requests
+2) need to create a dockerfile for our backend code
+3) create a sh script to run all of the basic flow steps with variables passed in via semaphore
+4) need a semaphore account (free for our repo!)
