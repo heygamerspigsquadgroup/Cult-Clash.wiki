@@ -38,6 +38,7 @@ The game manager checks for states that lock the game and resolve them. Also, th
         * Players can grab runes and other players if they aren't holding anything. 
         * If a player is holding something when they are grabbed, they drop whatever they (the holdee) were holding where the holder is once they are thrown. A player once grabbed will be freed if they aren't thrown within 5 seconds.
         * Players can only throw if they are holding something. The throw in the direction they are looking (left or right)  
+        * Grab and throw are the same button
     * Jump
         * Single jump only
     * Drop
