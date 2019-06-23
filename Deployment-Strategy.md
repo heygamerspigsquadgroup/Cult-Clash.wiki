@@ -14,6 +14,7 @@
 # Resources
 - <https://github.com/pgarbe/containers_on_aws>
 - <https://github.com/sjevs/cloudformation-s3-static-website-with-cloudfront-and-route-53>
+- <https://github.com/marketplace/semaphore>
 
 # Basic Flow
 1) build application
